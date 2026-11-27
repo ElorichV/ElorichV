@@ -76,7 +76,7 @@ Engineered a decoupled web ecosystem connecting a high-performance **.NET 8 Web 
 
 - **Stack:** .NET 8 · C# · React 18 · Vite · TypeScript · SQLite · AWS Elastic Beanstalk · CloudFront · GitHub Actions
 - **Key Features:** Native rate limiting (FixedWindow), CRLF / SMTP Header Injection mitigation, and dynamic bilingual content engine (`?lang=es|en`).
-- **Status:** 🚀 [Live Portfolio](https://d1xk37jjpjmwph.cloudfront.net/) · 📦 [Backend API Repo (AxelLinaresApi)](https://github.com/ElorichV/AxelLinaresApi) · 📦 [Frontend SPA Repo (cv-react-frontend)](https://github.com/ElorichV/cv-react-frontend)
+- **Status:** 🚀 [Live Portfolio](https://wonderful-plant-00c6cee10.4.azurestaticapps.net/) · 📦 [Backend API Repo (AxelLinaresApi)](https://github.com/ElorichV/AxelLinaresApi) · 📦 [Frontend SPA Repo (cv-react-frontend)](https://github.com/ElorichV/cv-react-frontend)
 
 ---
 
@@ -163,7 +163,7 @@ Resilient automated end-to-end testing framework engineered for high-traffic dig
   <a href="mailto:axel.a.linares@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://d1xk37jjpjmwph.cloudfront.net/" target="_blank">
+  <a href="https://wonderful-plant-00c6cee10.4.azurestaticapps.net/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Interactive Portfolio" />
   </a>
 </p>
