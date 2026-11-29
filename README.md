@@ -119,6 +119,7 @@ Resilient automated end-to-end testing framework engineered for high-traffic dig
 | Event / Hackathon | Project | Core Innovation |
 |---|---|---|
 | **AI Hackathon por México × Clara** *(Mexico Tech Week 2026)* | [Voz Abierta](https://github.com/ElorichV/Voz-abierta) | Bidirectional LSM ↔ Spanish real-time translator with 3D avatar & MediaPipe on CPU |
+| **Grok × Pey FinTech Hackathon** | [PeyOS Live (Billetazo)](https://github.com/ElorichV/Billetazo) | Real-time CoDi ($0.01 MXN) payment orchestrator with Standard Webhooks HMAC-SHA256, OTP Smart Lockers, multi-CLABE split-pay & SSE |
 | **Green AI & Open Source Hackathon** *(Hacktoberfest 2026)* | [BenchEngine (GreenGemma)](https://github.com/ElorichV/hacktoberfest2026) | Energy efficiency telemetric benchmark (Joules & tok/J) for local Gemma 4 with Ollama |
 | **Mobile AI Builder Challenge** | [Voice2Task](https://github.com/ElorichV/Voice2Task) | iOS app (SwiftUI + SwiftData) transcribing voice to structured GitHub issues with GPT-4o-mini |
 
@@ -126,8 +127,9 @@ Resilient automated end-to-end testing framework engineered for high-traffic dig
 
 ## 💼 Additional Engineering Projects
 
-- **🥖 [Sistema de Gestión para Panaderías](https://github.com/ElorichV/Sistema-de-gestion-para-panaderias):** Mission-critical inventory and POS system built with .NET 8 Web API (Clean Architecture, ACID transactional stock deduction) and React 18 + Vite dashboard.
-- **⚡ [TaskMaster-API (Modern CFML Showcase)](https://github.com/ElorichV/TaskMaster-API-Modern-CFML-Showcase):** Enterprise RESTful API built with modern CFML (100% cfscript) on Lucee & CommandBox with HMAC-SHA256 JWT auth and OWASP Top 10 mitigation.
+- **⚡ [Serverless & Batch Financial Order Processor](https://github.com/ElorichV/Serverless-Batch-Order-Processor):** Hybrid cloud financial order engine combining Java 21 SnapStart AWS Lambdas, S3, EventBridge, and CloudWatch AML compliance rules with fault-tolerant Spring Boot 3.3 + Spring Batch 5 chunk settlement on PostgreSQL 16, provisioned via Terraform for LocalStack & AWS Free Tier.
+- **🥖 [TahonaEngine · Sistema de Gestión para Panaderías](https://github.com/ElorichV/Sistema-de-gestion-para-panaderias):** Mission-critical 15-table 3NF database (63,500+ rows across 3 years, covering indexes, ACID transactions) and ERP/POS built with .NET 8 Clean Architecture, SQL Server, and a React 18 + WebGL DBA console.
+- **🛡️ [TaskMaster-API & Dual-Pane DevTools (Modern CFML + React)](https://github.com/ElorichV/TaskMaster-API-Modern-CFML-Showcase):** Enterprise RESTful API in 100% modern `cfscript` on Lucee & CommandBox (HMAC-SHA256 JWT, anti-BOLA/IDOR, parameterized SQL, RFC 7807) paired with a Dual-Pane React + TypeScript DevTools workspace (60% Kanban CRUD + 40% live HTTP/OWASP/`queryExecute()` inspector with simulated fallback).
 - **🧠 [Competitive Programming & Algorithms](https://github.com/ElorichV/Codigos-de-aprendizaje-y-competencia):** High-performance C++ solutions for algorithmic challenges (OMI, Codeforces, HackerRank) featuring Treap, Persistent Segment Tree, and DP.
 
 ---
